@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Pribadi</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+    }
+    header {
+      background: #007bff;
+      color: #fff;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    .hero {
+      background: #eaf1fb;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .hero-text {
+      max-width: 60%;
+    }
+    .hero-text h1 {
+      margin-bottom: 10px;
+    }
+    .hero img {
+      max-width: 300px;
+      border-radius: 10px;
+    }
+    .button {
+      background: #007bff;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .about {
+      background: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .about h2 {
+      margin-bottom: 10px;
+    }
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 10px;
+      margin-top: 20px;
+    }
+    .info-item {
+      background: #f0f0f0;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    .portfolio {
+      background: #ffffff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .portfolio-images {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    .portfolio-images img {
+      width: 200px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    footer {
+      background: #003f7f;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Brand</div>
+    <nav>
+      <a href="#">Header</a>
+      <a href="#">Biodata</a>
+      <a href="#">Portfolio</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Selamat Datang di Website Saya</h1>
+      <p>Ini adalah contoh header dengan dua kolom. Kolom kiri berisi teks seperti ini.</p>
+      <button class="button">Pelajari Lebih Lanjut</button>
+    </div>
+    <img src="assets\img\profil.jpg" alt="Foto Pribadi" />
+  </section>
+
+  <section class="about">
+    <h2>About Me</h2>
+    <p>A short introduction about myself</p>
+    <div class="info-grid">
+      <div class="info-item"><strong>Full Name:</strong> Dodi</div>
+      <div class="info-item"><strong>Education:</strong> S1 Informatika</div>
+      <div class="info-item"><strong>Pekerjaan:</strong> Programmer</div>
+      <div class="info-item"><strong>Contact:</strong> dodi@example.com</div>
+      <div class="info-item"><strong>Hobi:</strong> Membaca, Coding</div>
+      <div class="info-item"><strong>Alamat:</strong> Jakarta</div>
+    </div>
+  </section>
+
+  <section class="portfolio">
+    <h2>Portfolio</h2>
+    <div class="portfolio-images">
+      <div>
+        <img src="assets\img\proyek1.jpg" alt="Proyek 1" />
+        <p>Proyek 1<br /><small>Deskripsi proyek 1</small></p>
+      </div>
+      <div>
+        <img src="assets\img\proyek2.jpg" alt="Proyek 2" />
+        <p>Proyek 2<br /><small>Deskripsi proyek 2</small></p>
+      </div>
+      <div>
+        <img src="assets\img\proyek3.jpg" alt="Proyek 3" />
+        <p>Proyek 3<br /><small>Deskripsi proyek 3</small></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2024 Dodi. All rights reserved.
+  </footer>
+</body>
+</html>
